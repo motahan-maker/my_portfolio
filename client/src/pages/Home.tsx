@@ -88,7 +88,7 @@ export default function Home() {
       {/* Hero Section */}
       <section
         id="hero"
-        ref={(el) => (sectionRefs.current.hero = el)}
+        ref={(el) => { sectionRefs.current.hero = el; }}
         className={`relative overflow-hidden pt-20 pb-32 md:pt-32 md:pb-48 ${visibleSections.has('hero') ? 'animate-in' : ''}`}
       >
         {/* Background image */}
@@ -206,7 +206,7 @@ export default function Home() {
       {/* About Section */}
       <section
         id="about"
-        ref={(el) => (sectionRefs.current.about = el)}
+        ref={(el) => { sectionRefs.current.about = el; }}
         className={`py-20 md:py-32 border-t border-border ${visibleSections.has('about') ? 'animate-in' : ''}`}
       >
         <div className="container">
@@ -253,7 +253,7 @@ export default function Home() {
       {/* Skills Section */}
       <section
         id="skills"
-        ref={(el) => (sectionRefs.current.skills = el)}
+        ref={(el) => { sectionRefs.current.skills = el; }}
         className={`py-20 md:py-32 border-t border-border ${visibleSections.has('skills') ? 'animate-in' : ''}`}
       >
         <div className="container">
@@ -343,7 +343,7 @@ export default function Home() {
       {/* Contact Section */}
       <section
         id="contact"
-        ref={(el) => (sectionRefs.current.contact = el)}
+        ref={(el) => { sectionRefs.current.contact = el; }}
         className={`py-20 md:py-32 border-t border-border ${visibleSections.has('contact') ? 'animate-in' : ''}`}
       >
         <div className="container max-w-2xl">
@@ -415,7 +415,7 @@ export default function Home() {
       {/* Footer */}
       <footer
         id="footer"
-        ref={(el) => (sectionRefs.current.footer = el)}
+        ref={(el) => { sectionRefs.current.footer = el; }}
         className={`border-t border-border py-8 bg-card/50 ${visibleSections.has('footer') ? 'animate-in' : ''}`}
       >
         <div className="container text-center text-sm text-muted-foreground">
